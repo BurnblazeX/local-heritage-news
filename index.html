@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- TODO: Replace [PUBLICATION] with final publication name -->
+  <title>[PUBLICATION] | Local Heritage Stories</title>
+  <meta name="description" content="Independent student newsroom covering Malaysian local heritage, living culture, and the communities keeping traditions alive.">
+
+  <!-- Editorial Fonts: Newsreader (serif) + Inter (sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== HEADER / MASTHEAD ==================== -->
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span class="utility-tag">Special Edition: Local Heritage</span>
+        <span id="edition-date">Edition • Malaysia</span>
+      </div>
+    </div>
+
+    <div class="container masthead">
+      <!-- TODO: Replace [PUBLICATION] with final name or logo image -->
+      <a href="./index.html" class="masthead-brand">[PUBLICATION]</a>
+      <!-- TODO: Update tagline if group picks a specific one -->
+      <p class="masthead-tagline">Local stories, living traditions, and the communities shaping Malaysian heritage</p>
+    </div>
+
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="container nav-inner">
+        <a href="./index.html" class="nav-mini-brand">[PUBLICATION]</a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >Menu</button>
+
+        <ul class="nav-list" id="nav-list">
+          <li><a href="./index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="./news.html" class="nav-link">News</a></li>
+          <li><a href="./features.html" class="nav-link">Features</a></li>
+          <li><a href="./opinion.html" class="nav-link">Opinion</a></li>
+          <li><a href="./video.html" class="nav-link">Video</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content">
+
+    <!-- 1. FRONT PAGE HERO: Feature Lead + Right Rail -->
+    <section class="front-page" aria-labelledby="hero-headline">
+      <div class="container front-grid">
+
+        <!-- Main Lead Story: Feature -->
+        <article class="hero-lead">
+          <a href="./features.html" aria-label="Read feature story: The Fading Art of Traditional Beaded Shoes">
+            <div class="media-frame">
+              <!-- TODO: Swap placeholder div with:
+                   <img src="./assets/images/feature-shoes.jpg" alt="Describe photo here"> -->
+              <div class="img-placeholder">
+                <span class="img-placeholder__label">Original Photo Needed</span>
+                <span class="img-placeholder__note">Wah Aik shop / handmade shoes, Melaka</span>
+              </div>
+            </div>
+          </a>
+
+          <span class="eyebrow eyebrow--gold">Feature Story</span>
+
+          <h1 class="hero-title" id="hero-headline">
+            <a href="./features.html">The Fading Art of Traditional Beaded Shoes</a>
+          </h1>
+
+          <p class="hero-dek">
+            Inside Wah Aik in Melaka, siblings Tony, Simon, and Raymond Yeo, all past retirement age—continue a century-old family craft of handmade bound-foot and beaded shoes with no successor in sight.
+          </p>
+
+          <div class="meta-line">
+            <!-- TODO: Confirm author name & publish date -->
+            <span class="meta-author">By [Author TBD]</span>
+            <span class="meta-dot">~5 min read</span>
+          </div>
+        </article>
+
+        <!-- Right Rail: Hard News + Opinion + Video Teaser -->
+        <aside class="front-rail" aria-label="Top headlines">
+          <h2 class="rail-heading">In This Edition</h2>
+
+          <div class="rail-list">
+            <article class="rail-item">
+              <span class="eyebrow eyebrow--news">Hard News</span>
+              <h3 class="rail-title">
+                <a href="./news.html">Management of Hindu Temple in Rawang Withdraws Appeal Over Demolition Dispute</a>
+              </h3>
+              <p class="rail-excerpt">
+                The Sri Uchimalai Muniswaran Temple management withdrew its bid to reinstate an order halting demolition works and was ordered to pay RM10,000 in legal costs to Yayasan Kubra.
+              </p>
+              <div class="meta-line">
+                <span class="meta-author">By [Author TBD]</span>
+                <span class="meta-dot">~2 min read</span>
+              </div>
+            </article>
+
+            <article class="rail-item">
+              <span class="eyebrow">Opinion</span>
+              <h3 class="rail-title">
+                <a href="./opinion.html">Heritage for Sale: Does Tourism Help or Harm Living Culture?</a>
+              </h3>
+              <p class="rail-excerpt">
+                From George Town to Melaka, heritage tourism keeps traditional trades afloat—but risks turning living culture into a staged product built for visitors.
+              </p>
+              <div class="meta-line">
+                <span class="meta-author">By [Author TBD]</span>
+                <span class="meta-dot">~3 min read</span>
+              </div>
+            </article>
+
+            <article class="rail-item">
+              <span class="eyebrow eyebrow--gold">Video Package • 1:30</span>
+              <h3 class="rail-title">
+                <a href="./video.html">Watch: Heritage for Sale in Kuala Lumpur</a>
+              </h3>
+              <p class="rail-excerpt">
+                A 90-second voice-over report tracing living craft, tourism crowds, and commercialisation across Pasar Seni, Central Market, Kwai Chai Hong, and Petaling Street.
+              </p>
+            </article>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- 2. MULTIMEDIA SPOTLIGHT: Video News Package -->
+    <section class="video-band" aria-labelledby="video-spotlight-title">
+      <div class="container video-band-grid">
+        <a href="./video.html" class="video-poster" aria-label="Watch the 90-second video news package: Heritage for Sale">
+          <!-- TODO: Once filmed, you can place a thumbnail <img> behind .video-poster-inner -->
+          <div class="video-poster-inner">
+            <span class="play-btn" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            </span>
+            <span class="video-poster-meta">90-Second VO Package • Video Coming Soon</span>
+          </div>
+        </a>
+
+        <div class="video-copy">
+          <span class="eyebrow eyebrow--light">Featured Video Report</span>
+          <h2 id="video-spotlight-title">Heritage Should Be Lived, Not Just Displayed</h2>
+          <p>
+            Based on our opinion piece <em>“Heritage for Sale”</em>, this short voice-over package explores how tourism both sustains local artisans and pressures historic neighbourhoods across central Kuala Lumpur.
+          </p>
+
+          <div class="video-locations" aria-label="Filming locations">
+            <span class="pill">Pasar Seni</span>
+            <span class="pill">Central Market</span>
+            <span class="pill">Kwai Chai Hong</span>
+            <span class="pill">Petaling Street</span>
+          </div>
+
+          <div class="video-actions">
+            <a href="./video.html" class="btn btn--light">Watch Package</a>
+            <a href="./opinion.html" class="video-text-link">Read the Full Story →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ALL WRITTEN STORIES DECK -->
+    <section class="edition-section" aria-labelledby="all-stories-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="all-stories-heading">Read the Full Edition</h2>
+          <a href="./about.html" class="section-link">Meet the Newsroom →</a>
+        </div>
+
+        <div class="story-grid">
+          <!-- Card 1: Hard News -->
+          <article class="story-card">
+            <a href="./news.html" aria-label="Read Hard News story">
+              <div class="media-frame">
+                <!-- TODO: Replace with verified/credited photo -->
+                <div class="img-placeholder">
+                  <span class="img-placeholder__label">Hard News Photo</span>
+                  <span class="img-placeholder__note">Credit &amp; caption pending verification</span>
+                </div>
+              </div>
+            </a>
+            <div class="story-card__body">
+              <span class="eyebrow eyebrow--news">Hard News</span>
+              <h3 class="story-card__title">
+                <a href="./news.html">Rawang Temple Withdraws Appeal Over Demolition Dispute</a>
+              </h3>
+              <p class="story-card__excerpt">
+                Court proceedings conclude in Putrajaya over a contested site occupied since 1995, raising questions on land ownership and eviction procedure.
+              </p>
+              <div class="meta-line story-card__footer">
+                <span class="meta-author">By [Author TBD]</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Feature -->
+          <article class="story-card">
+            <a href="./features.html" aria-label="Read Feature story">
+              <div class="media-frame">
+                <!-- TODO: Replace with original photo -->
+                <div class="img-placeholder">
+                  <span class="img-placeholder__label">Feature Photo</span>
+                  <span class="img-placeholder__note">Photo of handmade shoes / craftsman bench</span>
+                </div>
+              </div>
+            </a>
+            <div class="story-card__body">
+              <span class="eyebrow eyebrow--gold">Feature</span>
+              <h3 class="story-card__title">
+                <a href="./features.html">The Fading Art of Traditional Beaded Shoes</a>
+              </h3>
+              <p class="story-card__excerpt">
+                Three elderly siblings in Melaka preserve a rare shoemaking tradition, and reflect on what remains when a century-old workshop closes.
+              </p>
+              <div class="meta-line story-card__footer">
+                <span class="meta-author">By [Author TBD]</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Opinion -->
+          <article class="story-card">
+            <a href="./opinion.html" aria-label="Read Opinion piece">
+              <div class="media-frame">
+                <!-- TODO: Replace with credited Petaling Street photo -->
+                <div class="img-placeholder">
+                  <span class="img-placeholder__label">Opinion Photo</span>
+                  <span class="img-placeholder__note">Petaling Street night market (add credit)</span>
+                </div>
+              </div>
+            </a>
+            <div class="story-card__body">
+              <span class="eyebrow">Opinion</span>
+              <h3 class="story-card__title">
+                <a href="./opinion.html">Heritage for Sale: Does Tourism Help or Harm Living Culture?</a>
+              </h3>
+              <p class="story-card__excerpt">
+                Responsible tourism can protect vanishing crafts—but only when local communities decide how their traditions are represented.
+              </p>
+              <div class="meta-line story-card__footer">
+                <span class="meta-author">By [Author TBD]</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THEME / MISSION BAND -->
+    <section class="mission-band" aria-labelledby="mission-heading">
+      <div class="container mission-inner">
+        <div>
+          <span class="eyebrow" id="mission-heading">About This Edition</span>
+          <p class="mission-quote">
+            “When we think of heritage, we often think of historical buildings,     but it also includes our traditions, beliefs, and everyday practices.”
+          </p>
+        </div>
+        <div>
+          <a href="./about.html" class="btn btn--outline">About the Team</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <!-- TODO: Replace [PUBLICATION] -->
+          <p class="footer-brand">[PUBLICATION]</p>
+          <p class="footer-desc">
+            A student-produced digital newsroom exploring local heritage, community identity, and living culture across Malaysia.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Sections</h3>
+          <ul class="footer-links">
+            <li><a href="./news.html">Hard News</a></li>
+            <li><a href="./features.html">Features</a></li>
+            <li><a href="./opinion.html">Opinion</a></li>
+            <li><a href="./video.html">Video Package</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Publication</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us &amp; Team</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 [PUBLICATION] • COM60704 / COM62004 Media Writing</span>
+        <span>Built as a Digital Newsroom Assessment Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
