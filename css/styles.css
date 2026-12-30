@@ -899,6 +899,12 @@ main {
   font-weight: 600;
 }
 
+.team-card__id {
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
 .team-card__bio {
   font-size: 0.88rem;
   color: var(--ink-muted);
